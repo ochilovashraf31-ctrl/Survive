@@ -1,4 +1,5 @@
-<!DOCTYPE>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -8,16 +9,16 @@
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 
-<body class="bg-[#080909] text-white font-sans">
+<body class="bg-[#080909] text-white font-sans overflow-x-hidden">
 <main>
 
     <section id="home" class="min-h-screen bg-cover bg-center relative"
              style="background-image: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.7)),url('./img/bg-image.png')">
 
-        <header class="max-w-6xl mx-auto px-6 py-6 flex justify-between items-center">
-            <img src="./img/logo.png" class="w-12" alt="Logo">
+        <header class="max-w-6xl mx-auto px-5 md:px-6 py-6 flex justify-between items-center gap-3">
+            <img src="./img/logo.png" class="w-10 md:w-12" alt="Logo">
 
-            <nav class="hidden md:flex gap-[80px] text-[10px] font-bold ml-[150px]">
+            <nav class="hidden md:flex gap-5 lg:gap-[80px] text-[10px] font-bold ml-0 lg:ml-[150px]">
                 <p>MAIN</p>
                 <p>ABOUT</p>
                 <p>GAME FEATURES</p>
@@ -25,7 +26,7 @@
                 <p>QUOTES</p>
             </nav>
 
-            <select class="bg-transparent text-white text-xs font-bold outline-none border-none cursor-pointer hover:text-[#ffb548] transition duration-300 ml-[100px]">
+            <select class="bg-transparent text-white text-xs font-bold outline-none border-none cursor-pointer hover:text-[#ffb548] transition duration-300 ml-auto md:ml-[30px] lg:ml-[100px]">
                 <option value="eng" class="bg-black">ENG</option>
                 <option value="rus" class="bg-black">RUS</option>
                 <option value="fra" class="bg-black">FRA</option>
@@ -33,25 +34,25 @@
             </select>
 
             <div>
-                <div class="flex gap-3">
-                    <img src="./img/xbox-icon.svg">
-                    <img src="./img/steam-icon.svg">
+                <div class="flex gap-2 md:gap-3">
+                    <img src="./img/xbox-icon.svg" class="w-5 md:w-auto" alt="Xbox">
+                    <img src="./img/steam-icon.svg" class="w-5 md:w-auto" alt="Steam">
                 </div>
             </div>
         </header>
 
-        <div class="text-center pt-28 px-4">
-            <h1 class="text-5xl md:text-7xl font-bold">
+        <div class="text-center pt-32 md:pt-28 px-4">
+            <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold">
                 SURVIVE AT ALL COSTS
             </h1>
 
-            <p class="text-xs md:text-sm tracking-widest mt-3">
+            <p class="text-[10px] md:text-sm tracking-widest mt-3">
                 EXPERIENCE NEW SOCIAL BATTLE ROYALE GAME
             </p>
 
-            <a href="#" class="inline-block bg-[#ffb548] text-black px-6 py-3 mt-8 text-xs font-bold">
+            <a href="#" class="inline-block bg-[#ffb548] text-black px-4 md:px-6 py-3 mt-8 text-xs font-bold">
                 Buy now on Steam
-                <span class="mx-3">|</span>
+                <span class="mx-2 md:mx-3">|</span>
                 $14.99
             </a>
         </div>
@@ -62,23 +63,23 @@
         </a>
     </section>
 
-    <section class="bg-[url('./img/bg-image-two')] bg-cover bg-center bg-no-repeat min-h-screen">
+    <section id="about" class="bg-[url('./img/bg-image-two')] bg-cover bg-center bg-no-repeat min-h-screen">
         <div class="bg-black/75 w-full min-h-screen flex items-center">
-            <div class="max-w-6xl mx-auto px-6 py-0 w-full">
-                <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="max-w-6xl mx-auto px-5 md:px-6 py-16 md:py-0 w-full">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                     <div>
                         <p class="text-xs font-bold tracking-widest">
                             WHAT IS SOS?
                         </p>
 
-                        <h2 class="text-5xl md:text-6xl mt-3 leading-none">
+                        <h2 class="text-4xl sm:text-5xl md:text-6xl mt-3 leading-none">
                             SOCIAL BATTLE<br>
                             ROYALE GAME
                         </h2>
 
-                        <div class="w-72 h-1 bg-white mt-4"></div>
+                        <div class="w-full max-w-72 h-1 bg-white mt-4"></div>
 
-                        <div class="max-w-xs ml-auto mt-12">
+                        <div class="max-w-full md:max-w-xs md:ml-auto mt-8 md:mt-12">
                             <p class="text-gray-300 text-sm leading-5 text-justify">
                                 Each round, <b class="text-white">you</b> and
                                 <b class="text-white">15</b> other contestants
@@ -94,18 +95,18 @@
                                 difference between
                                 <span class="border-b-2 border-[#ffb548] text-white">
                                 life and death.
-                            </span>
+                                </span>
                             </p>
                         </div>
                     </div>
 
-                    <div class="flex items-center gap-5">
-                        <div class="relative w-full">
+                    <div class="flex items-center gap-3 md:gap-5">
+                        <div class="relative w-full min-w-0">
                             <img src="./img/screenshot.jpg"
                                  class="w-full object-cover rounded-md"
                                  alt="Game image">
 
-                            <div class="absolute bottom-7 left-0 w-full flex justify-center gap-8 pr-[90px]">
+                            <div class="absolute bottom-7 left-0 w-full flex justify-center gap-5 md:gap-8 pr-0 md:pr-[90px]">
                                 <div class="w-3 h-3 rounded-full bg-white"></div>
                                 <div class="w-[20px] h-[2px] mt-[5px] ml-[-32px] bg-white"></div>
                                 <div class="w-3 h-3 rounded-full border border-white"></div>
@@ -116,7 +117,7 @@
                         </div>
 
                         <img src="./img/switch.png"
-                             class="w-5 h-8 object-contain"
+                             class="w-4 md:w-5 h-8 object-contain shrink-0"
                              alt="Next">
                     </div>
                 </div>
@@ -126,36 +127,36 @@
 
     <section id="features" class="bg-[url('./img/Group.jpg')] bg-cover bg-center bg-no-repeat min-h-screen">
         <div class="bg-black/40 min-h-screen">
-            <div class="max-w-6xl mx-auto px-6 py-0">
-                <div class="grid md:grid-cols-2 gap-10 items-center min-h-screen">
-                    <div class="flex items-end justify-center h-full">
+            <div class="max-w-6xl mx-auto px-5 md:px-6 py-16 md:py-0">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center min-h-screen">
+                    <div class="hidden md:flex items-end justify-center h-full">
                     </div>
 
-                    <div class="pb-10">
+                    <div class="pb-0 md:pb-10">
                         <p class="text-base font-bold tracking-widest">
                             WHAT'S SO SPECIAL?
                         </p>
 
-                        <h2 class="text-6xl md:text-7xl font-bold mt-3">
+                        <h2 class="text-5xl sm:text-6xl md:text-7xl font-bold mt-3">
                             FEATURES
                         </h2>
 
-                        <div class="mt-12">
-                            <div class="flex gap-7">
-                                <div class="flex flex-col items-center mt-[20px]">
+                        <div class="mt-10 md:mt-12">
+                            <div class="flex gap-4 md:gap-7">
+                                <div class="flex flex-col items-center mt-[20px] shrink-0">
                                     <div class="w-3 h-3 rounded-full bg-white"></div>
                                     <div class="w-[2px] h-28 bg-white"></div>
                                     <div class="w-3 h-3 rounded-full border-2 border-white"></div>
                                     <div class="w-3 h-3 rounded-full border-2 border-white mt-[60px]"></div>
                                 </div>
 
-                                <div class="space-y-9">
+                                <div class="space-y-9 min-w-0">
                                     <div>
-                                        <h3 class="text-2xl md:text-3xl font-bold text-[#ffb548]">
+                                        <h3 class="text-xl md:text-3xl font-bold text-[#ffb548]">
                                             SURVIVE AT ALL COSTS
                                         </h3>
 
-                                        <p class="text-gray-200 text-base leading-6 mt-3 max-w-md">
+                                        <p class="text-gray-200 text-sm md:text-base leading-6 mt-3 max-w-md">
                                             You have 30 minutes to find a relic,
                                             signal for extraction, and grab one
                                             of three spots on the rescue chopper.
@@ -163,13 +164,13 @@
                                     </div>
 
                                     <div>
-                                        <h3 class="text-2xl md:text-3xl font-bold text-[#ffb548]">
+                                        <h3 class="text-xl md:text-3xl font-bold text-[#ffb548]">
                                             CREATE ALLIES AND ENEMIES
                                         </h3>
                                     </div>
 
                                     <div>
-                                        <h3 class="text-2xl md:text-3xl font-bold text-[#ffb548]">
+                                        <h3 class="text-xl md:text-3xl font-bold text-[#ffb548]">
                                             IMPRESS THE AUDIENCE
                                         </h3>
                                     </div>
@@ -184,48 +185,48 @@
 
     <section id="requirements" class="bg-[url('./img/home.jpg')] bg-cover bg-center bg-no-repeat min-h-screen">
         <div class="bg-black/60 min-h-screen">
-            <div class="max-w-6xl mx-auto px-6 py-0">
+            <div class="max-w-6xl mx-auto px-5 md:px-6 py-16 md:py-0">
                 <div class="text-center mb-0">
-                    <p class="text-sm font-bold tracking-widest pt-[60px]">
+                    <p class="text-xs md:text-sm font-bold tracking-widest pt-0 md:pt-[60px]">
                         CAN MY COMPUTER RUN THIS GAME?
                     </p>
 
-                    <h2 class="text-5xl md:text-6xl font-bold mt-3">
+                    <h2 class="text-3xl sm:text-4xl md:text-6xl font-bold mt-3">
                         SYSTEM REQUIREMENTS
                     </h2>
                 </div>
 
-                <div class="max-w-xl mt-[100px] ml-[-100px] grid grid-cols-2 border-t border-l border-gray-700">
-                    <div class="border-r border-b border-gray-700 p-4">
-                        <h3 class="text-[#ffb548] text-lg font-bold">OS:</h3>
-                        <p class="text-gray-300 text-sm mt-2 leading-5">
+                <div class="w-full max-w-xl mt-10 md:mt-[100px] ml-0 md:ml-[-100px] grid grid-cols-2 border-t border-l border-gray-700">
+                    <div class="border-r border-b border-gray-700 p-3 md:p-4">
+                        <h3 class="text-[#ffb548] text-base md:text-lg font-bold">OS:</h3>
+                        <p class="text-gray-300 text-xs md:text-sm mt-2 leading-5">
                             Windows 7 64-bit only
                             <br>
                             (No OSX support at this time)
                         </p>
                     </div>
 
-                    <div class="border-r border-b border-gray-700 p-4">
-                        <h3 class="text-[#ffb548] text-lg font-bold">PROCESSOR:</h3>
-                        <p class="text-gray-300 text-sm mt-2 leading-5">
+                    <div class="border-r border-b border-gray-700 p-3 md:p-4">
+                        <h3 class="text-[#ffb548] text-sm md:text-lg font-bold">PROCESSOR:</h3>
+                        <p class="text-gray-300 text-xs md:text-sm mt-2 leading-5">
                             Intel Core 2 Duo @ 2.4 GHz or
                             AMD Athlon X2 @ 2.8 GHz
                         </p>
                     </div>
 
-                    <div class="border-r border-b border-gray-700 p-4">
-                        <h3 class="text-[#ffb548] text-lg font-bold">MEMORY:</h3>
-                        <p class="text-gray-300 text-sm mt-2">8 GB RAM</p>
+                    <div class="border-r border-b border-gray-700 p-3 md:p-4">
+                        <h3 class="text-[#ffb548] text-base md:text-lg font-bold">MEMORY:</h3>
+                        <p class="text-gray-300 text-xs md:text-sm mt-2">8 GB RAM</p>
                     </div>
 
-                    <div class="border-r border-b border-gray-700 p-4">
-                        <h3 class="text-[#ffb548] text-lg font-bold">STORAGE:</h3>
-                        <p class="text-gray-300 text-sm mt-2">8 GB available space</p>
+                    <div class="border-r border-b border-gray-700 p-3 md:p-4">
+                        <h3 class="text-[#ffb548] text-base md:text-lg font-bold">STORAGE:</h3>
+                        <p class="text-gray-300 text-xs md:text-sm mt-2">8 GB available space</p>
                     </div>
 
-                    <div class="col-span-2 border-r border-b border-gray-700 p-4">
-                        <h3 class="text-[#ffb548] text-lg font-bold">GRAPHICS:</h3>
-                        <p class="text-gray-300 text-sm mt-2 leading-5">
+                    <div class="col-span-2 border-r border-b border-gray-700 p-3 md:p-4">
+                        <h3 class="text-[#ffb548] text-base md:text-lg font-bold">GRAPHICS:</h3>
+                        <p class="text-gray-300 text-xs md:text-sm mt-2 leading-5">
                             NVIDIA GeForce GTX 660 2GB or
                             <br>
                             AMD Radeon HD 7850 2GB DirectX11 (Shader Model 5)
@@ -237,14 +238,14 @@
     </section>
 
     <section id="quotes" class="bg-[#08090a] min-h-screen flex items-center">
-        <div class="max-w-6xl mx-auto px-6 py-0 w-full">
-            <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div class="max-w-6xl mx-auto px-5 md:px-6 py-16 md:py-0 w-full">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
                 <div>
                     <p class="text-sm font-bold tracking-widest">
                         WHAT PEOPLE THINK?
                     </p>
 
-                    <h2 class="text-5xl md:text-6xl font-bold mt-3">
+                    <h2 class="text-4xl sm:text-5xl md:text-6xl font-bold mt-3">
                         PRESS QUOTES
                     </h2>
 
@@ -256,7 +257,7 @@
                         listen to what our users has to say.
                     </p>
 
-                    <a href="#" class="inline-block bg-[#ffb548] text-black px-7 py-4 text-sm font-bold mt-12 rounded-sm hover:bg-yellow-500">
+                    <a href="#" class="inline-block bg-[#ffb548] text-black px-7 py-4 text-sm font-bold mt-8 md:mt-12 rounded-sm hover:bg-yellow-500">
                         Read more testimonials
                     </a>
                 </div>
@@ -264,7 +265,7 @@
                 <div class="flex flex-col gap-6">
                     <div class="bg-[#191b1d] rounded-lg p-5 w-full md:w-[85%] md:ml-auto">
                         <div class="flex items-center gap-4">
-                            <img src="./img/ivan.jpg" class="w-12 h-12 rounded-full object-cover" alt="Evan">
+                            <img src="./img/ivan.jpg" class="w-12 h-12 rounded-full object-cover shrink-0" alt="Evan">
 
                             <div>
                                 <h3 class="text-[#ffb548] font-bold text-base">EVAN LAHTI</h3>
@@ -285,7 +286,7 @@
 
                     <div class="bg-[#191b1d] rounded-lg p-5 w-full md:w-[85%]">
                         <div class="flex items-center gap-4">
-                            <img src="./img/jada.jpg" class="w-12 h-12 rounded-full object-cover" alt="Jada">
+                            <img src="./img/jada.jpg" class="w-12 h-12 rounded-full object-cover shrink-0" alt="Jada">
 
                             <div>
                                 <h3 class="text-[#ffb548] font-bold text-base">JADA GRIFFIN</h3>
@@ -307,7 +308,7 @@
 
                     <div class="bg-[#191b1d] rounded-lg p-5 w-full md:w-[85%] md:ml-auto">
                         <div class="flex items-center gap-4">
-                            <img src="./img/aaron.jpg" class="w-12 h-12 rounded-full object-cover" alt="Aaron">
+                            <img src="./img/aaron.jpg" class="w-12 h-12 rounded-full object-cover shrink-0" alt="Aaron">
 
                             <div>
                                 <h3 class="text-[#ffb548] font-bold text-base">AARON WILLIAMS</h3>
@@ -334,8 +335,8 @@
 </main>
 
 <footer class="bg-[#08090a] text-white pt-0">
-    <div class="max-w-6xl mx-auto px-6 pt-0">
-        <div class="grid md:grid-cols-2 gap-12 items-center">
+    <div class="max-w-6xl mx-auto px-5 md:px-6 pt-0">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-center">
             <div class="flex justify-center">
                 <img src="./img/skull.png" class="w-full max-w-[350px] object-contain" alt="Skull">
             </div>
@@ -345,20 +346,20 @@
                     WANT TO STAY IN TOUCH?
                 </p>
 
-                <h2 class="text-4xl font-bold mt-3">
+                <h2 class="text-3xl md:text-4xl font-bold mt-3">
                     NEWSLETTER SUBSCRIBE
                 </h2>
 
-                <p class="text-gray-300 text-sm leading-5 mt-10">
+                <p class="text-gray-300 text-sm leading-5 mt-8 md:mt-10">
                     In order to start receiving our news, all you have to do
                     is enter your email address. Everything else will be
                     taken care of by us. We will send you emails containing
                     information about game. We don't spam.
                 </p>
 
-                <div class="flex flex-col sm:flex-row gap-3 mt-12">
+                <div class="flex flex-col sm:flex-row gap-3 mt-8 md:mt-12">
                     <input type="email" value="aliciilinavopir@gmail.com"
-                           class="bg-[#191b1d] text-[#ffb548] px-5 py-4 rounded-sm outline-none w-full">
+                           class="bg-[#191b1d] text-[#ffb548] px-5 py-4 rounded-sm outline-none w-full min-w-0">
 
                     <button class="bg-[#ffb548] text-black font-bold px-8 py-4 rounded-sm hover:bg-yellow-500 whitespace-nowrap">
                         Subscribe now
@@ -367,13 +368,13 @@
             </div>
         </div>
 
-        <div class="border-b border-gray-800 mt-20 pb-8">
+        <div class="border-b border-gray-800 mt-12 md:mt-20 pb-8">
             <div class="flex flex-col md:flex-row items-center justify-between gap-8">
                 <a href="#home">
                     <img src="./img/logo.png" class="w-20 object-contain" alt="SOS Logo">
                 </a>
 
-                <nav class="flex flex-wrap justify-center gap-6 text-xs font-bold tracking-widest">
+                <nav class="flex flex-wrap justify-center gap-4 md:gap-6 text-[10px] md:text-xs font-bold tracking-widest">
                     <a href="#home" class="hover:text-[#ffb548]">MAIN</a>
                     <a href="#about" class="hover:text-[#ffb548]">ABOUT</a>
                     <a href="#features" class="hover:text-[#ffb548]">GAME FEATURES</a>
@@ -381,7 +382,7 @@
                     <a href="#quotes" class="hover:text-[#ffb548]">QUOTES</a>
                 </nav>
 
-                <div class="flex items-center gap-[50px]">
+                <div class="flex items-center gap-7 md:gap-[50px]">
                     <a href="https://www.facebook.com/" target="_blank">
                         <img src="./img/facebook.png" class="w-5 h-5 object-contain" alt="Facebook">
                     </a>
@@ -406,7 +407,7 @@
                 © 2018 Outpost Games, Inc. All Rights Reserved
             </p>
 
-            <div class="flex flex-wrap justify-center gap-2 text-[10px] font-bold tracking-widest">
+            <div class="flex flex-wrap justify-center gap-2 text-[9px] md:text-[10px] font-bold tracking-widest">
                 <a href="#" class="hover:text-[#ffb548]">PRIVACY POLICY</a>
                 <span class="text-gray-500">|</span>
                 <a href="#" class="hover:text-[#ffb548]">TERMS OF SERVICES</a>
